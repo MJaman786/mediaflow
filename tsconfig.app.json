@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "target": "es2023",
+    "lib": ["ES2023", "DOM"],
+    "module": "esnext",
+    "types": ["vite/client"],
+    "skipLibCheck": true,
+    "ignoreDeprecations": "6.0",
+    "baseUrl": ".",
+    "paths": {
+      "media-core": ["packages/media-core/src/index.ts"],
+      "media-react": ["packages/media-react/src/index.tsx"],
+      "media-native": ["packages/media-native/src/index.tsx"],
+      "media-ui-react": ["packages/media-ui-react/src/index.tsx"],
+      "media-ui-native": ["packages/media-ui-native/src/index.tsx"]
+    },
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Linting */
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "erasableSyntaxOnly": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["src/main.tsx", "src/App.tsx", "src/app/**/*", "packages/**/*"]
+}
